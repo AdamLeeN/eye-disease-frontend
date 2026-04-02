@@ -47,7 +47,8 @@ export default function WorkbenchPage() {
 
   const fetchPatients = async () => {
     try {
-      const response = await fetch('http://localhost:8002/api/patients');
+      const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8002';
+      const response = await fetch(`${API_URL}/api/patients`);
       if (response.ok) {
         const data = await response.json();
         setPatients(data);
@@ -66,7 +67,8 @@ export default function WorkbenchPage() {
     console.log('Creating patient:', newPatient);
     setLoading(true);
     try {
-      const response = await fetch('http://localhost:8002/api/patients', {
+      const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8002';
+      const response = await fetch(`${API_URL}/api/patients`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -122,7 +124,8 @@ export default function WorkbenchPage() {
     formData.append('symptoms', symptoms);
 
     try {
-      const response = await fetch('http://localhost:8002/api/upload', {
+      const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8002';
+      const response = await fetch(`${API_URL}/api/upload`, {
         method: 'POST',
         body: formData
       });

@@ -42,7 +42,8 @@ export default function HistoryPage() {
   const fetchHistory = async () => {
     console.log('Fetching history...');
     try {
-      const response = await fetch('http://localhost:8002/api/analyses');
+      const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8002';
+      const response = await fetch(`${API_URL}/api/analyses`);
       console.log('History response status:', response.status);
       
       if (response.ok) {
