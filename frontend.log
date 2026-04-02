@@ -1,0 +1,32 @@
+Now using node v22.21.1 (npm v10.9.4)
+
+> fundus-diagnosis-frontend@2.0.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.2s
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1670ms (454 modules)
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /_next/static/webpack/855a6130f47bf9f5.webpack.hot-update.json 404 in 1843ms
+ ✓ Compiled in 186ms (235 modules)
+ ✓ Compiled / in 371ms (686 modules)
+ GET / 200 in 602ms
+ GET / 200 in 29ms
+ GET / 200 in 24ms
+ GET / 200 in 24ms
+ GET / 200 in 23ms
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 588ms (426 modules)
+ GET /favicon.ico 200 in 667ms
+ GET / 200 in 153ms
+ GET /favicon.ico 200 in 8ms
+ GET / 200 in 22ms
+ GET / 200 in 20ms
+ GET /favicon.ico 200 in 7ms
+ GET / 200 in 22ms
+ GET /favicon.ico 200 in 6ms
+ GET / 200 in 35ms
